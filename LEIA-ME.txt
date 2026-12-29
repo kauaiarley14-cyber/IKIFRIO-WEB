@@ -1,0 +1,17 @@
+IKIFRIO — VERSÃO SIMPLES POR VOZ
+
+COMO USAR
+1. Abra o site em Google Chrome atualizado, de preferência por um endereço HTTPS.
+2. Permita o acesso ao microfone.
+3. Toque em COMEÇAR A FALAR.
+4. Dite as informações do orçamento no seu ritmo: cliente, endereço, materiais, quantidades, preços e observações.
+5. Toque em FINALIZAR E PREPARAR PDF.
+6. Na tela de impressão, escolha "Salvar como PDF". Depois, compartilhe o arquivo pelo WhatsApp.
+
+IMPORTANTE
+- O site não separa aparelhos, serviços ou categorias. Ele registra o que for dito em texto corrido, organizado em linhas no documento.
+- O reconhecimento de voz depende do suporte do navegador, da internet e da permissão do microfone. O site tenta reiniciar a escuta se o navegador encerrar a sessão, preservando o texto já reconhecido.
+- Nenhum reconhecimento automático é perfeito. Confira nomes, números e preços antes de salvar o PDF.
+- A geração do PDF usa a opção de impressão do navegador. Escolha "Salvar como PDF".
+- O conteúdo fica na página enquanto ela estiver aberta. Não feche nem atualize antes de gerar o documento.
+- Para melhor funcionamento do microfone no celular, hospede os arquivos em HTTPS e abra pelo Chrome.

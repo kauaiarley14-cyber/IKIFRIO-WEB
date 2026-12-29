@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243b">
+  <title>IKIFRIO | Orçamento por voz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="logo">IK<span>I</span>FRIO</div>
+      <div class="subtitle">ORÇAMENTO POR VOZ</div>
+    </header>
+
+    <section class="intro">
+      <h1>Fale. Nós registramos.</h1>
+      <p>Toque no microfone e diga, do seu jeito, o nome do cliente, endereço, materiais, quantidades, preços e observações.</p>
+    </section>
+
+    <section class="voice-card">
+      <div id="status" class="status" aria-live="polite">Pronto para começar</div>
+      <button id="mic" class="mic" type="button" aria-label="Começar a gravação de voz">
+        <span class="mic-icon">🎙</span>
+        <strong id="micText">COMEÇAR A FALAR</strong>
+      </button>
+      <p class="hint">Pode falar naturalmente. Se o navegador interromper a escuta, o site tenta continuar e mantém o que já foi reconhecido.</p>
+      <div class="actions">
+        <button id="pause" class="secondary" type="button" disabled>Pausar</button>
+        <button id="finish" class="primary" type="button">FINALIZAR E PREPARAR PDF</button>
+      </div>
+    </section>
+
+    <section class="transcript-card">
+      <div class="transcript-head">
+        <h2>O que foi entendido</h2>
+        <button id="clear" class="text-button" type="button">Limpar texto</button>
+      </div>
+      <p class="small">Confira o texto abaixo. Se alguma palavra ou preço sair errado, toque no texto e corrija antes de gerar o PDF.</p>
+      <textarea id="transcript" placeholder="O texto que seu pai falar aparecerá aqui..." spellcheck="true"></textarea>
+      <div class="tip">Dica: fale em frases curtas e faça uma pequena pausa entre as informações. Não precisa seguir uma ordem fixa.</div>
+    </section>
+
+    <section class="pdf-card">
+      <h2>Documento</h2>
+      <p>Quando terminar, toque no botão abaixo. O documento será organizado com a marca IKIFRIO e pronto para salvar ou compartilhar em PDF.</p>
+      <button id="pdf" class="primary wide" type="button">GERAR / ATUALIZAR PDF</button>
+    </section>
+
+    <footer>IKIFRIO · Ferramenta simples para uso no trabalho</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
